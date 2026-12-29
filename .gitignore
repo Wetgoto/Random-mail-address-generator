@@ -1,0 +1,8 @@
+# Runtime data file (created next to TempMail.exe on first launch)
+/data.json
+/data.json.tmp
+
+# Local build output and IDE state
+/Source Code/TempMail/bin/
+/Source Code/TempMail/obj/
+.vs/
